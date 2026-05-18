@@ -1,12 +1,8 @@
 """
 ================================================================================
 MODELO DE CRECIMIENTO POBLACIONAL CON RECURSOS LIMITADOS
-Universidad San Buenaventura — Proyecto Ecuaciones Diferenciales
-================================================================================
 
-Autores : Juan Jose Quintero, Jeronimo Posada, Samuel Ariza
-Profesor: Carlos Alberto Marquez Fernandez
-Fecha   : Abril 2026
+================================================================================
 
 Descripción:
     Este programa analiza y compara el crecimiento poblacional mediante dos
